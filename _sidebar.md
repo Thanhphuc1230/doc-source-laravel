@@ -22,6 +22,8 @@
   * [Traits System](traits.md)
   * [Services](services.md)
   * [Authorization System](authorization.md)
+  * [Permission System](PERMISSION_USAGE_EXAMPLES.md)
+  * [User Role Management](USER_ROLE_MANAGEMENT_COMPLETE.md)
   * [Database Schema](database.md)
   * [Coding Standards](coding-standards.md)
   * [Testing Guide](testing.md)
